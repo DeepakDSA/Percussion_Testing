@@ -1,0 +1,23 @@
+# Build directories
+build/
+bin/
+out/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# OpenCV calibration outputs and logs
+data/calibration/camera_matrix.yml
+data/calibration/dist_coeffs.yml
+data/calibration/simple_calibration.yml
+
+# Test result outputs and generated CSV/PNG logs
+data/results/*
+data/output/*
+*.csv
+*.png
+*.log
